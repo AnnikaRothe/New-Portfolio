@@ -3,7 +3,6 @@ export default function Heading({ level = 1, children, color = 'pink', className
     pink: 'text-neon-pink drop-shadow-lg',
     green: 'text-neon-green drop-shadow-lg',
     violet: 'text-neon-violet drop-shadow-lg',
-    cyan: 'text-neon-cyan drop-shadow-lg',
   };
 
   const sizes = {
