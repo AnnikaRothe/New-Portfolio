@@ -38,6 +38,14 @@ body {
     text-shadow: 0 0 10px #aa00ff, 0 0 20px #aa00ff;
   }
 
+  .border-l-neon-pink {
+    border-left-color: #ff006e;
+  }
+
+  .border-l-neon-green {
+    border-left-color: #00ff88;
+  }
+
   .drop-shadow-neon {
     filter: drop-shadow(0 0 8px currentColor);
   }
