@@ -1,0 +1,44 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+  background: #000;
+  color: #fff;
+  overflow-x: hidden;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+/* Neon Glow Effects */
+@layer utilities {
+  .text-shadow-neon-pink {
+    text-shadow: 0 0 10px #ff006e, 0 0 20px #ff006e;
+  }
+
+  .text-shadow-neon-green {
+    text-shadow: 0 0 10px #00ff88, 0 0 20px #00ff88;
+  }
+
+  .text-shadow-neon-violet {
+    text-shadow: 0 0 10px #aa00ff, 0 0 20px #aa00ff;
+  }
+
+  .drop-shadow-neon {
+    filter: drop-shadow(0 0 8px currentColor);
+  }
+}
